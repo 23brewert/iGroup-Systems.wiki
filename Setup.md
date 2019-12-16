@@ -1,1 +1,1 @@
-Insert the following model and put it in ``ServerScriptService``
+Insert the following `[model](https://www.roblox.com)` and put it in ``ServerScriptService``
